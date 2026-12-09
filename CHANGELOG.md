@@ -1,6 +1,13 @@
 # Changelog
 
 
+## Unreleased
+
+### Fix
+
+* Bump the Python image from 3.14-alpine3.24 to 3.15-alpine3.25 (CVE-2026-140044) [Ben Dalling]
+
+
 ## 1.0.7 (2026-11-25)
 
 ### Fix
