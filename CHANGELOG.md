@@ -7,6 +7,20 @@
 
 * Bump the Python image from 3.14-alpine3.24 to 3.15-alpine3.25 (CVE-2026-140044) [Ben Dalling]
 
+### Build
+
+* Bump ghcr.io/devcontainers/features/python. [dependabot[bot]]
+
+  Bumps ghcr.io/devcontainers/features/python from 1.8.1 to 1.8.2.
+
+  ---
+  updated-dependencies:
+  - dependency-name: ghcr.io/devcontainers/features/python
+    dependency-version: 1.8.2
+    dependency-type: direct:production
+    update-type: version-update:semver-patch
+  ...
+
 
 ## 1.0.7 (2026-11-25)
 
